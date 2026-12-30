@@ -1,0 +1,42 @@
+---
+layout: base.njk
+title: Home
+description: Free strength training, conditioning, and injury prevention guides built specifically for water polo players.
+---
+<section class="hero">
+  <div class="wrap">
+    <h1>Train like a water polo player, not a swimmer or a bodybuilder.</h1>
+    <p class="hero-sub">Free, no-nonsense strength and conditioning guides built around what water polo actually demands: durable shoulders, explosive legs, and a body that holds up over a full season. Fundamentals first, always.</p>
+    <a class="btn" href="/topics/fundamentals/">Start with the fundamentals</a>
+  </div>
+</section>
+
+<section class="wrap topic-grid">
+  {%- for topic in topics %}
+  <a class="topic-card" href="/topics/{{ topic.slug }}/">
+    <h2>{{ topic.title }}</h2>
+    <p>{{ topic.short }}</p>
+  </a>
+  {%- endfor %}
+</section>
+
+<section class="wrap latest">
+  <h2>Latest guides</h2>
+  <ul class="article-list">
+    {%- for post in collections.article | reverse | limit(6) %}
+    <li class="article-card">
+      <a href="{{ post.url }}">
+        <h3>{{ post.data.title }}</h3>
+        <p>{{ post.data.description }}</p>
+        <span class="article-date">{{ post.data.topic | topicTitle }} · {{ post.data.date | readableDate }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p><a href="/articles/">See all articles &rarr;</a></p>
+</section>
+
+<section class="wrap about-teaser">
+  <h2>Who this is for</h2>
+  <p>This site is written for water polo players, high school through club and college, and for the parents and coaches who train them. The guides are free to read, with no sign-up — just training information worth using.</p>
+</section>

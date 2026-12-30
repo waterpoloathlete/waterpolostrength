@@ -1,0 +1,32 @@
+---
+layout: base.njk
+pagination:
+  data: topics
+  size: 1
+  alias: topic
+permalink: "/topics/{{ topic.slug }}/"
+eleventyComputed:
+  title: "{{ topic.title }}"
+  description: "{{ topic.description }}"
+---
+<div class="wrap">
+  <p class="breadcrumb"><a href="/">Home</a></p>
+  <h1>{{ topic.title }}</h1>
+  <p class="lede">{{ topic.description }}</p>
+
+  <ul class="article-list">
+    {%- for post in collections[topic.slug] | reverse %}
+    <li class="article-card">
+      <a href="{{ post.url }}">
+        <h2>{{ post.data.title }}</h2>
+        <p>{{ post.data.description }}</p>
+        <span class="article-date">{{ post.data.date | readableDate }}</span>
+      </a>
+    </li>
+    {%- else %}
+    <li class="empty">More guides on this topic are coming soon.</li>
+    {%- endfor %}
+  </ul>
+
+  <p><a href="/">&larr; Back to home</a></p>
+</div>

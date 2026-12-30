@@ -1,0 +1,15 @@
+---
+layout: base.njk
+---
+<article class="wrap article">
+  <p class="breadcrumb"><a href="/topics/{{ topic }}/">{{ topic | topicTitle }}</a></p>
+  <h1>{{ title }}</h1>
+  <p class="article-meta">Updated {{ date | readableDate }}</p>
+  <div class="article-body">
+    {{ content | safe }}
+  </div>
+
+  <div class="article-footer">
+    <p><a href="/topics/{{ topic }}/">&larr; More in {{ topic | topicTitle }}</a></p>
+  </div>
+</article>

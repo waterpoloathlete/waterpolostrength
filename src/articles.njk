@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: All Articles
+description: Every water polo strength, conditioning, and injury prevention guide on the site, newest first.
+permalink: /articles/
+---
+<div class="wrap">
+  <h1>All Articles</h1>
+  <p class="lede">Every guide on the site, newest first.</p>
+
+  <ul class="article-list">
+    {%- for post in collections.article | reverse %}
+    <li class="article-card">
+      <a href="{{ post.url }}">
+        <h2>{{ post.data.title }}</h2>
+        <p>{{ post.data.description }}</p>
+        <span class="article-date">{{ post.data.topic | topicTitle }} · {{ post.data.date | readableDate }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</div>
