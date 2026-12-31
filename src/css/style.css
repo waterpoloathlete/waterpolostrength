@@ -239,3 +239,5 @@ body {
 .btn-outline:hover { background: rgba(255,255,255,0.15); }
 .site-nav a.nav-cta { color: var(--gold); }
 @media (max-width: 480px) { .btn-outline { margin: 0.75rem 0 0; } }
+
+.article img, .simple-page img { max-width: 100%; height: auto; }
