@@ -8,16 +8,16 @@ permalink: /about/
 
 # About Water Polo Strength
 
-Water polo is a brutal sport on the body — constant eggbeater, explosive shooting and blocking, and full-contact wrestling for position, all while treading water. Most generic strength programs don't account for that. They're built for swimmers, or for field-sport athletes, and water polo players end up bolting on whatever's left over.
+Water polo is hard on your body. You're treading the whole time, shooting, blocking and wrestling for position. Most strength programs are made for swimmers or field sports, so water polo players end up piecing together whatever's left over.
 
-This site exists to fix that: free, straightforward guides on how to strength train, condition, and stay injury-free specifically for water polo — written for players, parents, and coaches who want to do this right without guessing.
+That's why I want this site here: free, simple guides on how to lift, condition and stay healthy for water polo. It's for players, parents and coaches who want to do it right without guessing.
 
-**The approach here is simple:**
+**How we go about it:**
 
-1. **Fundamentals before load.** Movement quality and mobility come before adding weight to the bar.
-2. **Train the shoulder like it matters.** It's a key area for overuse injuries in water polo, so it gets dedicated attention, not an afterthought.
-3. **Build strength that transfers.** Every exercise is chosen because it supports something you actually do in the pool.
+1. **Fundamentals before load.** Move well before you add weight.
+2. **Take care of your shoulders.** They're a key area for overuse injuries in this sport, so they get their own work.
+3. **Build strength you can use.** Every exercise is there because it helps with something you do in the pool.
 
-The guides here are free to read. If it helps you train smarter or stay healthier this season, it's done its job.
+It's all free. If it helps you train smarter or stay healthier this season, it did its job.
 
 </div>

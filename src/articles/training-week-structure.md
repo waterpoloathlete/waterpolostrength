@@ -1,39 +1,39 @@
 ---
 layout: article.njk
-title: "How to Structure Your Training Week: In-Season vs Off-Season"
-description: "How to balance lifting, conditioning, and pool time differently across the water polo season instead of running the same week year-round."
+title: "How to Set Up Your Week: In Season vs Off Season"
+description: "How to balance lifting, conditioning and pool time as the season changes."
 topic: fundamentals
 tags: ["article", "fundamentals"]
-date: 2026-02-16
+date: 2026-12-15
 ---
-A lot of water polo players run the same training week in July and in the middle of championship season, and wonder why they feel beat up by playoffs. Strength and conditioning work should shift in volume and intensity as the season shifts — heavy building blocks when you have recovery time to spare, maintenance-focused work when games are eating that recovery time instead.
+A lot of players run the same training week in July and in the middle of championships, then wonder why they're beat up by playoffs. Your lifting and conditioning need to change with the season. Build when you have time to recover. Hold on to it when games are taking that time.
 
-## Off-season: build
+## Off season: build
 
-This is when you have the most recovery capacity to spend, because there are no games disrupting it. Off-season is where you build the strength and conditioning base the whole season will draw on.
+No games, so this is when you can recover the most. Build the strength and conditioning you'll lean on all season.
 
-- **Strength: 3 sessions per week**, following a structured program like [the pressing/pulling split](/articles/shoulder-strength-program/) and [lower body base work](/articles/lower-body-base/), with room to progressively add load week to week
-- **Conditioning: 2 sessions per week**, building both the aerobic base and repeated-sprint capacity described in [dryland conditioning](/articles/dryland-conditioning/)
-- **Pool time:** technical skill work, shooting, and lower-volume scrimmaging
+- **Strength: 3 sessions a week** using a set program like the [pressing and pulling program](/articles/shoulder-strength-program/) and the [lower body work](/articles/lower-body-base/), adding load week to week
+- **Conditioning: 2 sessions a week**, building your aerobic base and your repeated sprints from [dryland conditioning](/articles/dryland-conditioning/)
+- **Pool time:** skill work, shooting and lighter scrimmages
 
-The goal of this phase isn't to peak — it's to bank strength and conditioning capacity you'll draw down during the season, when there's no time to build it fresh.
+You're not trying to peak here. You're putting strength in the bank for later.
 
-## Pre-season: sharpen
+## Pre season: sharpen
 
-Games are approaching but haven't started. Volume in the weight room starts to taper slightly while intensity holds, and conditioning shifts more toward game-specific patterns.
+Games are close. Lift a little less, keep the intensity up, and make your conditioning look more like the game.
 
-- **Strength: 2-3 sessions per week**, similar structure, slightly reduced volume (fewer total sets), especially on leg work so you're fresh for increasing pool volume
-- **Conditioning: 1-2 sessions per week**, shifting toward the game-specific circuits described in dryland conditioning
-- **Pool time increases significantly** — this is where game shape gets built
+- **Strength: 2-3 sessions a week**, same setup with fewer total sets, especially for legs, so you're fresh for more pool volume
+- **Conditioning: 1-2 sessions a week**, moving toward the game style circuits
+- **Pool time goes way up.** This is where you get in game shape.
 
-## In-season: maintain, don't build
+## In season: hold on to it
 
-This is the phase most players get wrong — they either keep training like it's off-season and show up to games fatigued, or they drop the weight room entirely and lose strength by playoffs. Neither is right. The goal in-season is maintenance: enough stimulus to hold onto your off-season strength, without adding fatigue that costs you in games.
+This is where most players get it wrong. Some keep training like it's off season and show up to games tired. Others quit the weight room and lose their strength by playoffs. In season, do enough to keep what you built without wearing yourself out.
 
-- **Strength: 1-2 sessions per week**, lower volume (2-3 sets per exercise instead of 3-5), similar intensity — you're not trying to add weight to the bar right now, you're trying to keep what you already built
-- **Shoulder prehab: stays non-negotiable**, every week, regardless of game schedule — this is cheap insurance against the exact time you can least afford an injury
-- **Conditioning: mostly comes from games and practice** — a standalone hard conditioning session the day before a game is usually a mistake, not dedication
+- **Strength: 1-2 sessions a week**, fewer sets (2-3 per exercise instead of 3-5), about the same intensity. You're keeping strength, not chasing new numbers.
+- **Shoulder prehab: every week, no excuses.** It's cheap insurance at the worst time to get hurt.
+- **Conditioning: mostly from games and practice.** A hard conditioning session the day before a game is usually a mistake.
 
-## The principle underneath all of this
+## The idea behind all of this
 
-Training and games both draw from the same recovery bank account. Off-season, that account is mostly full and games aren't withdrawing from it, so you can spend more on building. In-season, games are already making large withdrawals, so training has to shrink to protect what you've built rather than try to build more on top of an already-stressed system. Matching your training volume to how much recovery capacity the season is currently leaving you is the single biggest lever for staying strong *and* healthy through a full year.
+Training and games both take from the same recovery tank. In the off season the tank is mostly full, so you can spend more on building. In season, games are already draining it, so your training has to come down. Match your training to what you can recover from and you'll stay strong and healthy all year.

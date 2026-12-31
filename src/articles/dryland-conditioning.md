@@ -1,54 +1,51 @@
 ---
 layout: article.njk
-title: "Dryland Conditioning That Actually Transfers to the Pool"
-description: "How to structure dryland conditioning around water polo's real energy demands instead of generic cardio."
+title: "Dryland Conditioning That Carries Over to the Pool"
+description: "How to set up your dryland conditioning around the way a water polo game is really played."
 topic: conditioning
 tags: ["article", "conditioning"]
-updated: 2026-12-30
-date: 2026-02-09
+date: 2026-11-15
 ---
-Water polo is a repeated-sprint sport wearing an endurance-sport costume. A game isn't 30 continuous minutes of steady effort — it's short, violent bursts (a sprint to a counterattack, a fight for position, an explosive shot) separated by lower-intensity treading and repositioning, over and over, for four quarters. Dryland conditioning that ignores this pattern — long steady-state runs, for example — builds an engine that doesn't match the demand.
+A water polo game isn't 30 minutes at one steady pace. It's short, hard bursts: a sprint on the counter, a fight for position, an explosive shot. Then you tread, reposition and go again, for four quarters. If all you do on land is long slow runs, you're training for the wrong game.
 
-## Match the energy system to the game
+## Train for how the game is played
 
-In one analysis of international women's matches, hard efforts lasted about 7 seconds on average, with roughly 1.6 seconds of easier play for every second of hard work. Numbers vary by level and position.
+One study of international women's matches found that hard efforts lasted about 7 seconds on average, with about 1.6 seconds of easier play for every second of hard work. It varies by level and position.
 
-Water polo draws heavily on your **anaerobic** system (short, maximal efforts) layered on top of a solid **aerobic base** (recovering fast enough to do it again 40 seconds later). Training only one half of that leaves a gap:
+You need two things. The power to go all out for a few seconds (anaerobic), and the base to recover fast enough to do it again (aerobic). Skip either one and it shows:
 
-- **All steady-state cardio, no sprint work:** you'll have gas in the tank late in games but won't be explosive when it matters — slow off the mark to the counterattack, weak in a wrestling battle for position.
-- **All sprint work, no aerobic base:** you'll be explosive in the first quarter and fade hard by the third, because you can't recover between efforts.
+- **Only steady cardio, no sprints:** you'll have gas left late in the game but no burst. You'll be slow off the mark and lose wrestling battles for position.
+- **Only sprints, no base:** you'll fly in the first quarter and fade by the third because you can't recover between efforts.
 
-You need both, in roughly the ratio the game demands: short, hard efforts, built on top of a general aerobic base.
+## A simple dryland week
 
-## A simple weekly dryland structure
+Do **1-2 sessions a week**, on different days from your lifting if you can.
 
-**1-2 sessions per week**, separate from strength training days when possible:
+**Repeated sprints (do these first)**
+- 8-12 rounds of 15-20 seconds all out (sprints, bike, rower or battle ropes), with 30-40 seconds rest
+- This stop and start pattern is much closer to a game than a long run
+- Add rounds before you add intensity
 
-**Repeated-sprint conditioning (the priority piece)**
-- 8-12 rounds of 15-20 seconds max effort (sprints, bike, rower, or battle ropes), 30-40 seconds rest
-- This rest-to-work ratio mimics the stop-start pattern of a game far better than a continuous run does
-- Progress by adding rounds before you add intensity — more repeated efforts, not just harder ones
+**Easy aerobic work (still needed)**
+- 20-30 minutes easy (bike, swim or jog) at a pace where you can still talk, once a week
+- It's not exciting, but it helps you recover between hard efforts
 
-**General aerobic base (lower priority, still necessary)**
-- 20-30 minutes of easy continuous effort (bike, swim, jog) at a conversational pace, 1x per week
-- This isn't the exciting part, but it's what lets you recover between the hard efforts above — both in training and in games
+**Game style circuits**
+- Mix a short sprint with a strength effort, like fighting for position. For example, sprint 10m, then 5 seconds of pushing or holding against a partner or band. Repeat.
+- This teaches you to explode when you're already tired, which is what happens late in a quarter
 
-**Game-specific conditioning circuits**
-- Combine short sprints with a strength element to mimic fighting for position: e.g., sprint 10m, then 5 seconds of resisted holds or wrestling-style pushing against a partner or band, repeat
-- This trains the specific quality of being explosive *after* already being fatigued from positional battling — closer to what actually happens late in a quarter
+## Fit it around your lifting
 
-## Fit it around lifting, don't stack it blindly on top
+If you're also on a [strength program](/topics/strength/), don't do all out sprints the day before a heavy leg day. You'll show up tired and get less out of both. A week can look like this:
 
-If you're also following a [strength program](/topics/strength/), don't do max-effort sprint conditioning the day before a heavy lower-body session — you'll show up pre-fatigued and get less out of both. A workable weekly rhythm:
-
-- Mon: Strength (upper + lower)
-- Tue: Repeated-sprint conditioning
-- Wed: Pool skills / easy aerobic work
-- Thu: Strength (upper + lower)
-- Fri: Game-specific conditioning circuit
+- Mon: Strength (upper and lower)
+- Tue: Repeated sprints
+- Wed: Pool skills or easy aerobic work
+- Thu: Strength (upper and lower)
+- Fri: Game style circuit
 - Weekend: Games or rest
 
-Conditioning that mirrors the actual shape of a water polo game — short, hard, repeated, with real recovery windows — builds fitness that shows up in the fourth quarter, not just on a stopwatch in the gym.
+Train short, hard and repeated, with real rest in between. That's the fitness you'll feel in the fourth quarter.
 
 ## Sources
 

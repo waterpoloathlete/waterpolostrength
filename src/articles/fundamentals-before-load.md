@@ -1,42 +1,41 @@
 ---
 layout: article.njk
-title: "Why Fundamentals Matter Before You Load the Bar"
-description: "Movement quality and mobility come before weight on the bar. Here's what to check before you start a strength program."
+title: "Get Your Fundamentals Down Before You Add Weight"
+description: "Move well first, then load it. Here's what to check before you start a strength program."
 topic: fundamentals
 tags: ["article", "fundamentals"]
-updated: 2026-12-30
-date: 2026-01-12
+date: 2026-07-15
 ---
-It's tempting to walk into a weight room, pick a program off the internet, and start adding plates. For water polo players, that's a good way to end up with sore shoulders and a cranky low back by mid-season. Strength only helps you if your body can actually own the range of motion and positions you're loading. Fundamentals aren't the boring part before the "real" training starts — they're the part that decides whether the real training works.
+It's easy to walk into the weight room, grab a program off the internet and start piling on plates. That's a good way to end up with sore shoulders and a cranky low back halfway through the season. You have to be able to get into a position and own it before you put weight on it. That's where the real work starts.
 
-## What "fundamentals" actually means here
+## What I mean by fundamentals
 
-Three things, in order:
+Ask yourself three things, in this order:
 
-1. **Can you get into the position?** Before you load a squat, can you sit into a deep squat with your heels down and your chest up, unweighted? Before you press overhead, can you get your arm fully overhead without your low back arching to fake the range?
-2. **Can you control the position?** Getting into a position once is different from holding it under load, fatigue, and speed — which is exactly what a water polo game demands.
-3. **Can you repeat it?** Fundamentals aren't a one-time mobility test. They're patterns you groove every session so they hold up in the fourth quarter, not just in a fresh warm-up.
+1. **Can you get into the position?** Can you sit into a deep squat with no weight, heels down and chest up? Can you get your arm all the way overhead without arching your low back to cheat it?
+2. **Can you control it?** Getting there once is one thing. Holding it when you're loaded, tired and moving fast is what the game asks for.
+3. **Can you repeat it?** This isn't a one time mobility test. Practice these every session so they still hold up in the fourth quarter.
 
-## The water polo-specific fundamentals to check first
+## What to check first
 
-- **Shoulder overhead range, both arms.** Water polo shoulders are asymmetric — your shooting arm does far more throwing than your other arm. Check both sides separately, not just "can I touch the wall."
-- **Thoracic spine rotation.** Shooting, passing, and blocking all pull rotation from your upper back. If your t-spine is locked up, your shoulder and low back pay for it.
-- **Hip internal and external rotation.** Eggbeater lives here. Eggbeater asks a lot of your hips and knees, so check that your hips move comfortably in both directions.
-- **Core control under an unstable base.** You're rarely standing on solid ground when you brace. Training core stability while treading or floating matters more than crunches ever will.
+- **Overhead range, both shoulders.** Your shooting arm throws far more than your other arm. Check each side on its own.
+- **Upper back rotation.** You need it to shoot, pass and block. If your upper back is locked up, your shoulder and low back pay for it.
+- **Hip rotation, in and out.** Eggbeater lives here. It asks a lot of your hips and knees, so make sure your hips move comfortably both ways.
+- **Core control with nothing solid under you.** You're almost never standing on anything when you brace. Core work while treading or floating will do more for you than crunches.
 
 ## A simple rule for the first few weeks
 
-If a movement doesn't look clean at bodyweight or with light resistance, adding load doesn't fix it — it just adds consequences. Spend the first 2-3 weeks of any new training block on:
+If it doesn't look clean with bodyweight or a light resistance, don't add load. Weight won't fix it. It'll just make the mistake cost more. For the first 2-3 weeks of a new training block, do this:
 
-- Mobility work for the areas above, 5-10 minutes before lifting
-- Light-load technique work on your main lifts (squat pattern, hinge pattern, push, pull, carry)
-- Deliberately slow reps so you can feel where the position breaks down
+- Mobility for the areas above, 5-10 minutes before you lift
+- Light technique work on your main lifts (squat, hinge, push, pull, carry)
+- Slow reps, so you can feel where your position breaks down
 
-This isn't "wasted time" before the good stuff. This *is* the good stuff — it's what makes every pound you add later actually count instead of getting absorbed by a joint that was never ready for it.
+Don't think of this as wasted time. It's what makes every pound you add later count.
 
 ## Where to go next
 
-Once your fundamentals are solid, move into [Strength Training](/topics/strength/) for water polo-specific lifting, and check [Injury Prevention](/topics/injury-prevention/) for the shoulder work that should run alongside your lifting year-round, not just when something already hurts.
+Once you've got these down, move on to [Strength Training](/topics/strength/). Check out [Injury Prevention](/topics/injury-prevention/) too. That shoulder work should run alongside your lifting all year, before anything hurts.
 
 ## Sources
 
