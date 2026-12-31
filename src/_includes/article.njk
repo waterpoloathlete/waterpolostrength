@@ -4,12 +4,35 @@ layout: base.njk
 <article class="wrap article">
   <p class="breadcrumb"><a href="/topics/{{ topic }}/">{{ topic | topicTitle }}</a></p>
   <h1>{{ title }}</h1>
-  <p class="article-meta">Updated {{ date | readableDate }}</p>
+  <p class="article-meta">{{ content | readingTime }} min read · Updated {{ (updated or date) | readableDate }}</p>
+
+  {% set headings = content | toc %}
+  {% if headings.length > 2 %}
+  <nav class="toc" aria-label="On this page">
+    <strong>On this page</strong>
+    <ul>{% for h in headings %}<li><a href="#{{ h.id }}">{{ h.text | safe }}</a></li>{% endfor %}</ul>
+  </nav>
+  {% endif %}
+
   <div class="article-body">
-    {{ content | safe }}
+    {{ content | headingIds | safe }}
+  </div>
+
+  <p class="note">General training education, not medical advice. If you're under 18, lift with a qualified coach supervising. Stop if something hurts.</p>
+
+  <div class="cta">
+    <h2>What should we cover next?</h2>
+    <p>Tell us the topic you want as an article or video.</p>
+    <a class="btn" href="/request/">Request a topic</a>
   </div>
 
   <div class="article-footer">
-    <p><a href="/topics/{{ topic }}/">&larr; More in {{ topic | topicTitle }}</a></p>
+    <h2>Keep reading</h2>
+    <ul>
+    {%- for post in collections[topic] %}{% if post.url != page.url %}
+      <li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
+    {%- endif %}{% endfor %}
+      <li><a href="/articles/">All articles</a></li>
+    </ul>
   </div>
 </article>

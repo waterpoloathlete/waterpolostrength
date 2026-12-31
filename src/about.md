@@ -15,7 +15,7 @@ This site exists to fix that: free, straightforward guides on how to strength tr
 **The approach here is simple:**
 
 1. **Fundamentals before load.** Movement quality and mobility come before adding weight to the bar.
-2. **Train the shoulder like it matters.** It's the joint that ends water polo careers most often — it gets dedicated attention, not an afterthought.
+2. **Train the shoulder like it matters.** It's a key area for overuse injuries in water polo, so it gets dedicated attention, not an afterthought.
 3. **Build strength that transfers.** Every exercise is chosen because it supports something you actually do in the pool.
 
 The guides here are free to read. If it helps you train smarter or stay healthier this season, it's done its job.

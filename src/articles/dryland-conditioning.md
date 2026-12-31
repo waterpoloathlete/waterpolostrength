@@ -4,11 +4,14 @@ title: "Dryland Conditioning That Actually Transfers to the Pool"
 description: "How to structure dryland conditioning around water polo's real energy demands instead of generic cardio."
 topic: conditioning
 tags: ["article", "conditioning"]
+updated: 2026-12-30
 date: 2026-02-09
 ---
-Water polo is a repeated-sprint sport wearing an endurance-sport costume. A game isn't 30 continuous minutes of steady effort — it's short, violent bursts (a sprint to a counterattack, a fight for position, a explosive shot) separated by lower-intensity treading and repositioning, over and over, for four quarters. Dryland conditioning that ignores this pattern — long steady-state runs, for example — builds an engine that doesn't match the demand.
+Water polo is a repeated-sprint sport wearing an endurance-sport costume. A game isn't 30 continuous minutes of steady effort — it's short, violent bursts (a sprint to a counterattack, a fight for position, an explosive shot) separated by lower-intensity treading and repositioning, over and over, for four quarters. Dryland conditioning that ignores this pattern — long steady-state runs, for example — builds an engine that doesn't match the demand.
 
 ## Match the energy system to the game
+
+In one analysis of international women's matches, hard efforts lasted about 7 seconds on average, with roughly 1.6 seconds of easier play for every second of hard work. Numbers vary by level and position.
 
 Water polo draws heavily on your **anaerobic** system (short, maximal efforts) layered on top of a solid **aerobic base** (recovering fast enough to do it again 40 seconds later). Training only one half of that leaves a gap:
 
@@ -46,3 +49,7 @@ If you're also following a [strength program](/topics/strength/), don't do max-e
 - Weekend: Games or rest
 
 Conditioning that mirrors the actual shape of a water polo game — short, hard, repeated, with real recovery windows — builds fitness that shows up in the fourth quarter, not just on a stopwatch in the gym.
+
+## Sources
+
+- [Time-motion analysis of international women's water polo](https://pubmed.ncbi.nlm.nih.gov/19211943/)

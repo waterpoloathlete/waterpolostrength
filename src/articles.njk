@@ -8,6 +8,10 @@ permalink: /articles/
   <h1>All Articles</h1>
   <p class="lede">Every guide on the site, newest first.</p>
 
+  <label class="search-label" for="search">Search articles</label>
+  <input id="search" class="search" type="search" placeholder="Try: shoulder, eggbeater, in-season">
+  <p id="no-results" hidden>Nothing yet. <a href="/request/">Request that topic</a>.</p>
+
   <ul class="article-list">
     {%- for post in collections.article | reverse %}
     <li class="article-card">
@@ -20,3 +24,18 @@ permalink: /articles/
     {%- endfor %}
   </ul>
 </div>
+
+<script>
+  const box = document.getElementById("search");
+  const cards = [...document.querySelectorAll(".article-card")];
+  box.addEventListener("input", () => {
+    const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const card of cards) {
+      const match = words.every((w) => card.textContent.toLowerCase().includes(w));
+      card.hidden = !match;
+      if (match) shown++;
+    }
+    document.getElementById("no-results").hidden = shown > 0;
+  });
+</script>

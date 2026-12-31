@@ -4,9 +4,10 @@ title: "Why Fundamentals Matter Before You Load the Bar"
 description: "Movement quality and mobility come before weight on the bar. Here's what to check before you start a strength program."
 topic: fundamentals
 tags: ["article", "fundamentals"]
+updated: 2026-12-30
 date: 2026-01-12
 ---
-It's tempting to walk into a weight room, pick a program off the internet, and start adding plates. For water polo players, that's how shoulders get wrecked and low backs get cranky by mid-season. Strength only helps you if your body can actually own the range of motion and positions you're loading. Fundamentals aren't the boring part before the "real" training starts — they're the part that decides whether the real training works.
+It's tempting to walk into a weight room, pick a program off the internet, and start adding plates. For water polo players, that's a good way to end up with sore shoulders and a cranky low back by mid-season. Strength only helps you if your body can actually own the range of motion and positions you're loading. Fundamentals aren't the boring part before the "real" training starts — they're the part that decides whether the real training works.
 
 ## What "fundamentals" actually means here
 
@@ -18,9 +19,9 @@ Three things, in order:
 
 ## The water polo-specific fundamentals to check first
 
-- **Shoulder overhead range, both arms.** Water polo shoulders are asymmetric — your shooting arm gets pounded far more than your off arm. Check both sides separately, not just "can I touch the wall."
+- **Shoulder overhead range, both arms.** Water polo shoulders are asymmetric — your shooting arm does far more throwing than your other arm. Check both sides separately, not just "can I touch the wall."
 - **Thoracic spine rotation.** Shooting, passing, and blocking all pull rotation from your upper back. If your t-spine is locked up, your shoulder and low back pay for it.
-- **Hip internal and external rotation.** Eggbeater lives here. Stiff hips push the workload down into your knees, which is a common source of knee pain in water polo players.
+- **Hip internal and external rotation.** Eggbeater lives here. Eggbeater asks a lot of your hips and knees, so check that your hips move comfortably in both directions.
 - **Core control under an unstable base.** You're rarely standing on solid ground when you brace. Training core stability while treading or floating matters more than crunches ever will.
 
 ## A simple rule for the first few weeks
@@ -36,3 +37,8 @@ This isn't "wasted time" before the good stuff. This *is* the good stuff — it'
 ## Where to go next
 
 Once your fundamentals are solid, move into [Strength Training](/topics/strength/) for water polo-specific lifting, and check [Injury Prevention](/topics/injury-prevention/) for the shoulder work that should run alongside your lifting year-round, not just when something already hurts.
+
+## Sources
+
+- Croteau et al. (2021), [Prevalence and mechanisms of injuries in water polo: a systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8183217/)
+- Lloyd et al. (2014), [Position statement on youth resistance training](https://pubmed.ncbi.nlm.nih.gov/24055781/)

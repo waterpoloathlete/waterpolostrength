@@ -4,13 +4,14 @@ title: "The Water Polo Shoulder: A Pressing and Pulling Program That Doesn't Wre
 description: "A pressing and pulling split for water polo players that builds shooting power without overloading the shoulder joint."
 topic: strength
 tags: ["article", "strength"]
+updated: 2026-12-30
 date: 2026-01-19
 ---
-The water polo shoulder takes an enormous amount of volume — hundreds of shots, passes, and blocks a week, on top of eggbeater-driven torso rotation, on top of getting grabbed and held underwater. A generic bodybuilding push/pull split, heavy on bench press and light on the muscles that stabilize the shoulder blade, tends to make that worse, not better. This is a simple framework for building real pressing and throwing strength while protecting the joint that takes the most abuse in the sport.
+The water polo shoulder takes an enormous amount of volume — hundreds of shots, passes, and blocks a week, on top of eggbeater-driven torso rotation, on top of getting grabbed and held underwater. A generic bodybuilding push/pull split, heavy on bench press and light on the muscles that stabilize the shoulder blade, doesn't do much to prepare it for that. This is a simple framework for building real pressing and throwing strength while protecting the joint that takes the most abuse in the sport.
 
 ## The imbalance you're working against
 
-Water polo overdevelops the "mirror muscles" — chest, front delts, lats — through shooting and swimming volume alone. What it doesn't train well on its own is the rotator cuff and the muscles that control the shoulder blade (lower traps, serratus anterior, rear delts). When that imbalance grows unchecked, the shoulder joint loses its centering, and that's when impingement and labrum issues show up.
+Shooting and swimming put a lot of work through your chest, the front of your shoulders and your lats. Your rotator cuff and the muscles that control your shoulder blade (lower traps, serratus anterior, rear delts) need their own attention. Research links shoulder injuries in water polo to low strength, limited flexibility and high throwing volume, although that evidence is still limited.
 
 The fix isn't to stop pressing. It's to make sure pulling and cuff work get equal priority, not leftover time at the end of a session.
 
@@ -40,3 +41,7 @@ The fix isn't to stop pressing. It's to make sure pulling and cuff work get equa
 Add weight only when every rep of every set looks identical to the first rep — same range of motion, same speed, no compensation. If form degrades under fatigue, that's your ceiling for the week, not a reason to grind out uglier reps. Water polo shoulders get plenty of grinding already in the pool; the weight room is where you build the buffer, not spend it.
 
 Pair this with the [daily shoulder prehab routine](/articles/shoulder-prehab-routine/) on non-lifting days to keep the joint resilient across a full season.
+
+## Sources
+
+- Croteau et al. (2021), [Prevalence and mechanisms of injuries in water polo: a systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8183217/)
